@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Oliver! 👋
 
-<!--
-**Oliver-Johnson/Oliver-Johnson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a PhD student in Quantum Technology Engineering at the University of Southampton, working on quantum algorithms for molecular simulations. I also build tools and hardware projects in my spare time! Here's a few of my public repos you might find useful!
 
-Here are some ideas to get you started:
+## Projects
+| Project | Type | What it does | Links |
+|---|---|---|---|
+| **DrawerForge** | Website | Gridfinity planner for 3D printing focusing on drawers |  |
+| **MacrosLog** | Website/Web App |  |  |
+| **music-capsule** | Desktop Tool |  |  |
+| **quick-send-for-claude** | Desktop Tool |  |  |
+| **Drag-to-Display** | Desktop Tool |  |  |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
